@@ -1,0 +1,7 @@
+{
+    "bot_name": "DeepBot",
+    "prefix": "!",
+    "max_tokens": 200,
+    "temperature": 0.7,
+    "version": "1.0.0"
+}
